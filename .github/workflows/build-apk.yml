@@ -58,7 +58,7 @@ jobs:
           pip install buildozer cython==0.29.33
 
       - name: Build APK
-        run: buildozer -v android debug
+        run: buildozer -v android debug --no-cache
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
